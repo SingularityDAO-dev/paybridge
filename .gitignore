@@ -1,0 +1,13 @@
+node_modules/
+dist/
+cache/
+artifacts/
+typechain-types/
+coverage/
+.env
+.vscode/
+.idea/
+*.log
+deployments/local*
+deployments/hardhat*
+.DS_Store

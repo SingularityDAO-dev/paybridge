@@ -1,0 +1,22 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["lib"]
+cache_path = "cache"
+verbosity = 3
+optimizer = true
+optimizer_runs = 200
+
+[profile.default.fuzz]
+runs = 1000
+
+[profile.ci]
+verbosity = 4
+
+[rpc_endpoints]
+mainnet = "${RPC_URL}"
+sepolia = "${SEPOLIA_RPC_URL}"
+anvil = "http://localhost:8545"
+
+[etherscan]
+mainnet = { key = "${ETHERSCAN_API_KEY}" }
